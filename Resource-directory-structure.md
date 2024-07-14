@@ -18,7 +18,7 @@ Typically:
 
 * `01` is her un-transformed form, typically her school uniform or casual outfits.
 
-* `50`, and `02`, `03`, ... etc can be her seasonal outfits like winter wearing, or her swimming suits, or her special outfits in events or festivals.
+* `50`, and `02`, `03`, ... etc are special ones, can be her seasonal outfits (winter wearing), her sports suits, her swimming suits, or her special outfits in events or festivals.
 
 * `88` should be her appearance in PAPA's MagiRepo, however this costume is just still picture, not actually an animated Live2D model. Generally a distinct unit is rolled out with animated Live2D model (on April Fool's Day usually).
 
