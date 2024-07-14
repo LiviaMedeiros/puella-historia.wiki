@@ -12,6 +12,8 @@ Scripts of stories in JSON format, including [special ones](#scenariojsongeneral
 
 #### scenario/json/adv/
 
+Adv[enture]. Story scripts are/were stored here locally but JP server at some point (or maybe even never?) removed them from `asset_main.json`.
+
 ##### scenario/json/adv/scenario_0/
 
 Tutorial for beginners
@@ -52,7 +54,7 @@ Special script which "acts" on your game home page. It describes facial expressi
 
 For [Sawa Sudachi](https://magireco.fandom.com/wiki/Sawa_Sudachi) and [Sawa Sudachi (Valentine's ver.)](https://magireco.fandom.com/wiki/Sawa_Sudachi_(Valentine%27s_ver.)), this file also contains Japanese subtitles because she cannot speak human-understandable language :-)
 
-(Note that there're "translation devices" (翻訳装置) which can be used like wearable costumes, and if you chose to switch to/wear on the "translation device", Sudachi speaks in Japanese so that there won't be subtitles in this situation. Besides, the "translated version" contains an actually *different* set of lines than normal)
+(Note that there're "translation devices" (翻訳装置) which can be used like wearable costumes, and if you chose to switch to/wear on the "translation device", Sudachi speaks in Japanese so that there won't be subtitles in this situation. Besides, the "translated device" contains an actually *different* set of lines than normal)
 
 For the now defunct EN server or rayshift's [Magia Translate](https://github.com/rayshift/magiatranslate) project, this file contains English subtitles.
 
