@@ -2,7 +2,7 @@
 
 ## Live2D ID
 
-The LIVE2D_ID simply consists of four-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits.
+The LIVE2D_ID simply consists of four-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
 
 ### Unit ID
 
