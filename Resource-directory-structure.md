@@ -48,6 +48,6 @@ For the now defunct EN server or rayshift's Magia Translate project, this file c
 
 (CN is a different case that Bilibili implemented [their own mechanism](https://github.com/segfault-bilibili/magireco_cn_char_text/blob/master/lobby_vo_char_text.json) to display Simplified Chinese subtitles)
 
-(TW did not seem to have Traditional Chinese subtitles at all?)
+(TW did not seem to have Traditional Chinese subtitles here at all?)
 
 #### scenario/json/oneShot/
