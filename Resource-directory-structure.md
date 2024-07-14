@@ -1,3 +1,29 @@
+# How f4samurai organize unit/costume/memoria/story IDs
+
+## Live2D ID
+
+The LIVE2D_ID simply consists of four-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits.
+
+### Unit ID
+
+Each magical girl **unit** has an four-digits ID. Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
+
+However, one magical girl unit can also have multiple switchable costumes. Each costume can (not sure whether it's "always" here) have its corresponding quest and story.
+
+### Costume ID
+
+Typically:
+
+* `00` is the magical girl outfit.
+
+* `01` is her un-transformed form, typically her school uniform or casual outfits.
+
+* `50`, and `02`, `03`, ... etc can be her seasonal outfits like winter wearing, or her swimming suits, or her special outfits in events or festivals.
+
+* `88` should be her appearance in PAPA's MagiRepo, however this costume is just still picture, not actually an animated Live2D model. Generally a distinct unit is rolled out with animated Live2D model (on April Fool's Day usually).
+
+# `resource/` directory structure
+
 ## scenario/
 
 Scenario (story) related files
