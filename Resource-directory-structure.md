@@ -28,7 +28,7 @@ Most stories have their corresponding quest, with some exceptions. Similarly, mo
 
 Please refer to [scenario/json/adv/](#scenariojsonadv).
 
-# `resource/` directory structure
+# Directory structure of `resource/`
 
 ## scenario/
 
