@@ -12,7 +12,7 @@ Scripts of stories in JSON format, including [special ones](#scenariojsongeneral
 
 #### scenario/json/adv/
 
-Adv[enture]. Story scripts are/were stored here locally but JP server at some point (or maybe even never?) removed them from `asset_main.json`.
+Adv[enture]. Story scripts are/were stored here locally but JP server at some point removed them from `asset_main.json`. (or maybe they even never included them in `asset_main.json` at all?)
 
 ##### scenario/json/adv/scenario_0/
 
