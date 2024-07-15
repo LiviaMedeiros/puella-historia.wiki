@@ -26,63 +26,63 @@ Typically:
 
 Most stories have their corresponding quest, with some exceptions. Similarly, most but not every quest has its corresponding story. A quest can also be linked to more than one small story slices/parts as well, so that you may have to click "SKIP" button multiple times before or after completing one quest.
 
-Please refer to [scenario/json/adv/](#scenariojsonadv).
+Please refer to [/scenario/json/adv/](#scenariojsonadv).
 
 # Directory structure of `resource/`
 
-## scenario/
+## /scenario/
 
 Scenario (story) related files
 
-### scenario/img/
+### /scenario/img/
 
 Image files related to/used in stories.
 
-### scenario/json/
+### /scenario/json/
 
 Scripts of stories in JSON format, including [special ones](#scenariojsongeneral) which "acts" on your game home page.
 
-#### scenario/json/adv/
+#### /scenario/json/adv/
 
 Adv[enture]. Story scripts are/were stored here locally but JP server at some point removed them from `asset_main.json`. (or maybe they even never included them in `asset_main.json` at all?) However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in this way.
 
-##### scenario/json/adv/scenario_0/
+##### /scenario/json/adv/scenario_0/
 
 Tutorial for beginners
 
-##### scenario/json/adv/scenario_1/
+##### /scenario/json/adv/scenario_1/
 
 Main story
 
 ###### Challenge quests for the Main Story
 
-##### scenario/json/adv/scenario_2/
+##### /scenario/json/adv/scenario_2/
 
 Another story
 
-##### scenario/json/adv/scenario_3/
+##### /scenario/json/adv/scenario_3/
 
 Mahou shoujo story
 
-##### scenario/json/adv/scenario_4/
+##### /scenario/json/adv/scenario_4/
 
 Mirrors story
 
-##### scenario/json/adv/scenario_5/
+##### /scenario/json/adv/scenario_5/
 
 Event story
 
 Each event has a four-digits event ID, eg. 
 
-##### scenario/json/adv/scenario_6/
+##### /scenario/json/adv/scenario_6/
 
 Special story (and other miscellaneous ones)
 
-##### scenario/json/adv/scenario_7/
+##### /scenario/json/adv/scenario_7/
 
 Costume story
 
-#### scenario/json/general/
+#### /scenario/json/general/
 
 * [LIVE2D_ID](#live2d-id).json
 
@@ -98,4 +98,4 @@ For the now defunct EN server or rayshift's [Magia Translate](https://github.com
 
 (TW did not seem to have Traditional Chinese subtitles here at all?)
 
-#### scenario/json/oneShot/
+#### /scenario/json/oneShot/
