@@ -132,7 +132,7 @@ Adv[enture].
 
 ##### /scenario/json/adv/scenario_0/
 
-Tutorial for beginners
+Tutorial for beginners, prologue of Arc 1
 
 ##### /scenario/json/adv/scenario_1/
 
