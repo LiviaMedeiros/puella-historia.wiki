@@ -26,7 +26,21 @@ Typically:
 
 Most stories have their corresponding quest, with some exceptions. Similarly, most but not every quest has its corresponding story. A quest can also be linked to more than one small story slices/parts as well, so that you may have to click "SKIP" button multiple times before or after completing one quest.
 
-Please refer to [/scenario/json/adv/](#scenariojsonadv).
+*Note: story scripts were once locally stored in [/scenario/json/adv/](#scenariojsonadv) but JP server at some point (maybe) removed the corresponding record entries from `asset_main.json`, therefore, beginning from that time, those files are no longer stored locally - or maybe they are never included in `asset_main.json` at all. However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in the way that: the leading number `0`-`7` indicates its classification.*
+
+### Section ID
+
+#### Main Story
+
+Take `101101` as an example. This is Main Story (`10`), Arc 1, Chapter 1 (`11`), Section 1 (`01`).
+
+Internally it consists of leading `10`, two-digits `genericId` `11` representing Arc and Chapter number, and two-digits `genericIndex` `01` representing Section number.
+
+Arc 1 has a **prologue** which begins at `000001`, ends at `000003`, which also act as the tutorial.
+
+After that **Arc 1** begins at `101101` (Chapter 1, Section 1), ends at `102005` (Chapter 10, Section 5).
+
+**Arc 2** begins at `102101` ("Chapter 0" Prologue, Section 1), ends at `103306` (Chapter 12, Section 6).
 
 # Directory structure of `resource/`
 
@@ -44,7 +58,7 @@ Scripts of stories in JSON format, including [special ones](#scenariojsongeneral
 
 #### /scenario/json/adv/
 
-Adv[enture]. Story scripts are/were stored here locally but JP server at some point removed them from `asset_main.json`. (or maybe they even never included them in `asset_main.json` at all?) However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in this way.
+Adv[enture]. 
 
 ##### /scenario/json/adv/scenario_0/
 
@@ -99,3 +113,5 @@ For the now defunct EN server or rayshift's [Magia Translate](https://github.com
 (TW did not seem to have Traditional Chinese subtitles here at all?)
 
 #### /scenario/json/oneShot/
+
+Might be the "initial" state of Live2D model when you see a magical girl in the **archive/gallery**.
