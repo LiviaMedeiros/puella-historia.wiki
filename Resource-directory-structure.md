@@ -46,7 +46,9 @@ Internally it consists of leading `10`, two-digits `genericId` `11` representing
 
 Internally their Section IDs continued right after Main Story Arc 2, although they (except [the prologue](#prologue-puella-historia-present-day-kamihama) and [the final chapter](#final-chapter-puella-historia-pillar-of-tomorrow)) were released as a series of `DAILYTOWER`-type events.
 
-*Note: an entrance button (which was not initially present) was added to the Main Story tab, positioned at the bottom-left corner of screen, roughly at the time of the release of [The Mirage of Alexandria Arc](https://wiki.puella-magi.net/Magia_Record_Story_Puella_Historia_The_Mirage_of_Alexandria_Arc). After that, all Puella Historia **normal** (challenges are not included to be persistent) quests become persistently accessible and playable - unlike other normal events, after the date of end, the quests of normal events always became simply inaccessible, except for corresponding stories which were still added to the archive/gallery list.*
+Note: an entrance button (which was not initially present) was added to the Main Story tab, positioned at the bottom-left corner of screen, roughly at the time of the release of [The Mirage of Alexandria Arc](https://wiki.puella-magi.net/Magia_Record_Story_Puella_Historia_The_Mirage_of_Alexandria_Arc).
+
+After that, all Puella Historia *normal* (challenges are not included to be persistent) quests become **persistently accessible and playable** - unlike other normal events, after the date of end, the quests of normal events always became simply inaccessible, except for corresponding stories which were still added to the archive/gallery list.
 
 ##### Prologue: [Puella Historia Present-day Kamihama](https://wiki.puella-magi.net/Puella_Historia_Present-day_Kamihama)
 
