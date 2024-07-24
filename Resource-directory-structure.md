@@ -36,11 +36,79 @@ Take `101101` as an example. This is Main Story (`10`), Arc 1, Chapter 1 (`11`),
 
 Internally it consists of leading `10`, two-digits `genericId` `11` representing Arc and Chapter number, and two-digits `genericIndex` `01` representing Section number.
 
-Arc 1 has a **prologue** which begins at `000001`, ends at `000003`, which also act as the tutorial.
+* Arc 1 has a **prologue** which begins at `000001`, ends at `000003`, which also act as the tutorial.
 
-After that **Arc 1** begins at `101101` (Chapter 1, Section 1), ends at `102005` (Chapter 10, Section 5).
+* after the prologue, **Arc 1** begins at `101101` (Chapter 1, Section 1), ends at `102005` (Chapter 10, Section 5).
 
-**Arc 2** begins at `102101` ("Chapter 0" Prologue, Section 1), ends at `103306` (Chapter 12, Section 6).
+* **Arc 2** begins at `102101` ("Chapter 0" Prologue, Section 1), ends at `103306` (Chapter 12, Section 6).
+
+#### Puella Historia
+
+Internally their Section IDs continued right after Main Story Arc 2, although they (except [the prologue](#prologue-puella-historia-present-day-kamihama) and [the final chapter](#final-chapter-puella-historia-pillar-of-tomorrow)) were released as a series of `DAILYTOWER`-type events.
+
+*Note: an entrance button (which was not initially present) was added to the Main Story tab, positioned at the bottom-left corner of screen, roughly at the time of the release of [The Mirage of Alexandria Arc](https://wiki.puella-magi.net/Magia_Record_Story_Puella_Historia_The_Mirage_of_Alexandria_Arc). After that, all Puella Historia **normal** (challenges are not included to be persistent) quests become persistently accessible and playable - unlike other normal events, after the date of end, the quests of normal events always became simply inaccessible, except for corresponding stories which were still added to the archive/gallery list.*
+
+##### Prologue: [Puella Historia Present-day Kamihama](https://wiki.puella-magi.net/Puella_Historia_Present-day_Kamihama)
+
+`103401` - `103407`
+
+Note: Present-day Kamihama stories **have no corresponding quest**, they are STORY-only.
+
+*Another note: were gradually opened, as the following stories released one by one.*
+
+##### [Puella Historia The Battle Shamanesses of Kamihama](https://wiki.puella-magi.net/Puella_Historia_The_Ikusamiko_of_Kamihama_Arc)
+
+`103501` - `103502`
+
+`DAILYTOWER`-type event.
+
+Note: beginning from this chapter, the corresponding Story IDs are **inconsistent** with the Section/Quest Battle IDs.
+
+The Story IDs of this chapter begin at `518310-0`, NOT something like `103501-0`.
+
+##### [Puella Historia The Mirage of Alexandria](https://wiki.puella-magi.net/Puella_Historia_The_Mirage_of_Alexandria_Arc)
+
+`103601` - `103602`
+
+`DAILYTOWER`-type event.
+
+Note: the Story IDs of this chapter begin at `518610-0`, **inconsistent** with the Section/Quest Battle IDs.
+
+##### [Puella Historia The Valkyrie of Vik](https://wiki.puella-magi.net/Puella_Historia_Valkyrie_of_Vik_Arc)
+
+`103701` - `103702`
+
+`DAILYTOWER`-type event.
+
+Note: the Story IDs of this chapter begin at `519010-0`, **inconsistent** with the Section/Quest Battle IDs.
+
+##### [Puella Historia The Rakshasi of Tibet](https://wiki.puella-magi.net/Puella_Historia_The_Rakshasi_of_Tibet)
+
+`103801` - `103802`
+
+`DAILYTOWER`-type event.
+
+Note: the Story IDs of this chapter begin at `519110-0`, **inconsistent** with the Section/Quest Battle IDs.
+
+##### [Puella Historia The Heiress of Yamatai](https://wiki.puella-magi.net/Puella_Historia_The_Heiress_of_Yamatai_Arc)
+
+`103901` - `103902`
+
+`DAILYTOWER`-type event.
+
+Note: the Story IDs of this chapter begin at `519410-0`, **inconsistent** with the Section/Quest Battle IDs.
+
+##### [Puella Historia The Lovers in the Pax Romana](https://wiki.puella-magi.net/Puella_Historia_The_Lovers_in_the_Pax_Romana_Arc)
+
+`104001` - **`104003`**
+
+Note: the Story IDs of this chapter begin at `519601-0`, **inconsistent** with the Section/Quest Battle IDs.
+
+##### Final Chapter: [Puella Historia Pillar of Tomorrow](https://wiki.puella-magi.net/Puella_Historia_Pillar_of_Tomorrow)
+
+**`PUELLA_RAID`-type event**, `104101` - `104102`
+
+Note: the Story IDs of this chapter begin at `104101-1`, **now consistent** with the Section/Quest Battle IDs.
 
 # Directory structure of `resource/`
 
