@@ -198,13 +198,11 @@ However, even if the story JSONs are no longer stored locally, the server still 
 
 ##### /scenario/json/adv/scenario_0/
 
-Tutorial for beginners, prologue of Arc 1
+Tutorial for beginners, [prologue of Arc 1](#prologue-of-arc-1).
 
 ##### /scenario/json/adv/scenario_1/
 
-Main story
-
-###### Challenge quests for the Main Story
+[Main Story](#main-story).
 
 ##### /scenario/json/adv/scenario_2/
 
