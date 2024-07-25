@@ -24,7 +24,13 @@ Typically:
 
 ## Story/Quest ID
 
-Most stories have their corresponding quest, with some exceptions. Similarly, most but not every quest has its corresponding story. A quest can also be linked to more than one small story slices/parts as well, so that you may have to click "SKIP" button multiple times before or after completing one quest.
+Generally speaking the game contents are organized in a hierarchy like this:
+
+1. Firstly the story consists of multiple chapters, a `chapter` consists of `section(s)`.
+
+2. Then a `section` consists of `quest battle(s)`.
+
+3. And then a `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle.
 
 *Note: story scripts were once locally stored in [/scenario/json/adv/](#scenariojsonadv) but JP server at some point (maybe) removed the corresponding record entries from `asset_main.json`, therefore, beginning from that time, those files are no longer stored locally - or maybe they are never included in `asset_main.json` at all. However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in the way that: the leading number `0`-`7` indicates its classification.*
 
