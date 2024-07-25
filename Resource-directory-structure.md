@@ -32,7 +32,7 @@ Generally speaking the game contents are organized in a hierarchy like this:
 
 3. And then each `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle, thus the [Story ID](#story-id)s.
 
-4. There are also [Quest Adventure ID](#quest-adventure-id)s, which register (1) which stories have been read; (2) and whether the user chose to SKIP a story.
+4. There are also [Quest Adventure ID](#quest-adventure-id)s, which register (1) which stories have already been read; (2) and whether the user has chosen to SKIP a story.
 
 You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
