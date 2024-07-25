@@ -24,6 +24,18 @@ Typically:
 
 ## Story/Quest ID
 
+Internally the game identifies thousands of story JSON files with `storyId`.
+
+A `storyId` looks like `101301-1_1EqbA`, in which: 
+
+1. the leading `101301` part is the 6-digits [Section ID](#section-id).
+
+2. the following `-1` part is the splitted part index.
+
+3. the final `_1EqbA` part is the 5-character alphanumerical `secret` value.
+
+*Note: the `secret` value did not seem to exist in Main Story earlier than Arc 1 Chapter 3.*
+
 Generally speaking the game contents are organized in a hierarchy like this:
 
 1. Firstly the story consists of multiple chapters, a `chapter` consists of `section(s)`.
@@ -35,6 +47,8 @@ Generally speaking the game contents are organized in a hierarchy like this:
 You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
+
+Note: referenced as `sectionId` internally.
 
 #### Main Story
 
