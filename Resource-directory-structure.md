@@ -2,11 +2,13 @@
 
 ## Live2D ID
 
-The `live2dId` simply consists of 4-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
+The `live2dId` simply consists of 4-digits [Unit ID](#unit-id) and 2-digits [Costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
 
 ### Unit ID
 
-Each magical girl **unit** has an 4-digits ID. Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
+Each magical girl **unit** has an 4-digits Unit ID, internally referenced as `charaId`.
+
+Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
 
 However, one magical girl unit can also have multiple switchable costumes. Each costume can (not sure whether it's "always" here) have its [corresponding quest and story](#scenariojsonadvscenario_7).
 
