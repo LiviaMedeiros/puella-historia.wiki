@@ -26,9 +26,9 @@ Typically:
 
 Generally speaking the game contents are organized in a hierarchy like this:
 
-1. Firstly the story consists of multiple `chapters`, a `chapter` consists of `section(s)`, thus we have 6-digits [Section ID](#section-id)s.
+1. Firstly the story consists of multiple `chapters`, a `chapter` consists of `section(s)`, thus we have numerical 6-digits [Section ID](#section-id)s.
 
-2. Then a `section` consists of one or multiple `quest battle(s)`, thus we have purely numerical [Quest Battle ID](#quest-battle-id)s.
+2. Then a `section` consists of one or multiple `quest battle(s)`, thus we have also purely numerical [Quest Battle ID](#quest-battle-id)s.
 
 3. And then each `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle, thus the [Story ID](#story-id)s.
 
@@ -36,11 +36,13 @@ You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
 
+Purely numerical. 6-digits, eg. `101101`.
+
 Note: referenced as `sectionId` internally.
 
 #### Main Story
 
-Take `101101` as an example, this `sectionId` encodes these informations:
+Take `101101` as an example, this `sectionId` encodes the following info:
 
 1. the leading `10`: Main Story.
 
@@ -134,7 +136,17 @@ Note: the Story IDs of this chapter begin at `104101-1`, **now consistent** with
 
 ### Quest Battle ID
 
+Also purely numerical. Just [Section ID](#section-id) concatenated with the battle index number.
 
+#### Normal Battle
+
+For example: `1011011` is simply `101101` + `1`,  `sectionId` + battle index.
+
+#### Challenge Battle
+
+Each Main Story quest battle has two versions, "normal" or "challenge".
+
+For challenge battles, `5` is inserted in the middle, thus the ID then looks like: `101101` + `5` + `1`, `sectionId` + `5` + battle index.
 
 ### Story ID
 
