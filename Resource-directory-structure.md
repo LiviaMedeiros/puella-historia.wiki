@@ -32,7 +32,7 @@ Generally speaking the game contents are organized in a hierarchy like this:
 
 3. And then a `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle.
 
-*Note: story scripts were once locally stored in [/scenario/json/adv/](#scenariojsonadv) but JP server at some point (maybe) removed the corresponding record entries from `asset_main.json`, therefore, beginning from that time, those files are no longer stored locally - or maybe they are never included in `asset_main.json` at all. However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in the way that: the leading number `0`-`7` (or `9` for scene0) indicates its classification.*
+You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
 
@@ -134,7 +134,11 @@ Scripts of stories in JSON format, including [special ones](#scenariojsongeneral
 
 #### /scenario/json/adv/
 
-Adv[enture]. 
+Adv[enture].
+
+Note: story scripts were (probably) once locally stored here but JP server at some point (maybe) removed the corresponding record entries from `asset_main.json`, therefore, beginning from that time, those files are no longer stored locally - or maybe they are never included in `asset_main.json` at all.
+
+However, even if the story JSONs are no longer stored locally, the server still organizes the resource files in the way that: the leading number of Story ID indicates its classification, ranging from `0`-`7`, or `9` for scene0.
 
 ##### /scenario/json/adv/scenario_0/
 
