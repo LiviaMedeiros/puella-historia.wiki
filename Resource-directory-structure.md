@@ -2,7 +2,7 @@
 
 ## Live2D ID
 
-The LIVE2D_ID simply consists of 4-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
+The `live2dId` simply consists of 4-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
 
 ### Unit ID
 
@@ -230,7 +230,7 @@ Costume story
 
 #### /scenario/json/general/
 
-* [LIVE2D_ID](#live2d-id).json
+* [Live2D ID](#live2d-id).json
 
 Special script which "acts" on your game home page. It describes facial expressions, voice filenames (played if enabled/downloaded), and body motions of a magical girl when she stands in front you in the game home page.
 
@@ -245,5 +245,7 @@ For the now defunct EN server or rayshift's [Magia Translate](https://github.com
 (TW did not seem to have Traditional Chinese subtitles here at all?)
 
 #### /scenario/json/oneShot/
+
+* [Live2D ID](#live2d-id).json
 
 Might be the "initial" state of Live2D model when you see a magical girl in the **archive/gallery**.
