@@ -60,7 +60,7 @@ After that, all Puella Historia *normal* (challenges are not included to be pers
 
 `103401` - `103407`
 
-Note: Present-day Kamihama stories **have no corresponding quest**, they are STORY-only.
+Note: Present-day Kamihama stories does NOT have corresponding quests, they only have `NONE`-type dummy quests. They are STORY-only.
 
 *Another note: were gradually opened, as the following stories released one by one.*
 
