@@ -2,11 +2,11 @@
 
 ## Live2D ID
 
-The LIVE2D_ID simply consists of four-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
+The LIVE2D_ID simply consists of 4-digits [UNIT_ID](#unit-id) and 2-digits [costume ID](#costume-id), eg: `100100` is Tamaki Iroha in her magical girl outfits, where the leading `1001` part is her unit ID, and the ending `00` part is her costume ID.
 
 ### Unit ID
 
-Each magical girl **unit** has an four-digits ID. Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
+Each magical girl **unit** has an 4-digits ID. Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
 
 However, one magical girl unit can also have multiple switchable costumes. Each costume can (not sure whether it's "always" here) have its [corresponding quest and story](#scenariojsonadvscenario_7).
 
@@ -24,25 +24,13 @@ Typically:
 
 ## Story/Quest ID
 
-Internally the game identifies thousands of story JSON files with `storyId`.
-
-A `storyId` looks like `101301-1_1EqbA`, in which: 
-
-1. the leading `101301` part is the 6-digits [Section ID](#section-id).
-
-2. the following `-1` part is the splitted part index.
-
-3. the final `_1EqbA` part is the 5-character alphanumerical `secret` value.
-
-*Note: the `secret` value did not seem to exist in Main Story earlier than Arc 1 Chapter 3.*
-
 Generally speaking the game contents are organized in a hierarchy like this:
 
-1. Firstly the story consists of multiple chapters, a `chapter` consists of `section(s)`.
+1. Firstly the story consists of multiple `chapters`, a `chapter` consists of `section(s)`, thus we have 6-digits [Section ID](#section-id)s.
 
-2. Then a `section` consists of `quest battle(s)`.
+2. Then a `section` consists of one or multiple `quest battle(s)`, thus we have purely numerical [Quest Battle ID](#quest-battle-id)s.
 
-3. And then a `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle.
+3. And then each `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle, thus the [Story ID](#story-id)s.
 
 You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
@@ -52,15 +40,27 @@ Note: referenced as `sectionId` internally.
 
 #### Main Story
 
-Take `101101` as an example. This is Main Story (`10`), Arc 1, Chapter 1 (`11`), Section 1 (`01`).
+Take `101101` as an example, this `sectionId` encodes these informations:
 
-Internally it consists of leading `10`, two-digits `genericId` `11` representing Arc and Chapter number, and two-digits `genericIndex` `01` representing Section number.
+1. the leading `10`: Main Story.
 
-* Arc 1 has a **prologue** which begins at `000001`, ends at `000003`, which also act as the tutorial.
+2. the following `11`: Chapter 1 of Arc 1. Internally referenced as 2-digits `genericId`.
 
-* after the prologue, **Arc 1** begins at `101101` (Chapter 1, Section 1), ends at `102005` (Chapter 10, Section 5).
+3. the ending `01`: Section 1. Internally referenced as 2-digits `genericIndex`.
 
-* **Arc 2** begins at `102101` ("Chapter 0" Prologue, Section 1), ends at `103306` (Chapter 12, Section 6).
+##### Prologue of Arc 1
+
+`000001`-`000003`.
+
+Note: these also act as the tutorial for beginners.
+
+##### Arc 1, Chapter 1-10
+
+`101101` (Chapter 1, Section 1) - `102005` (Chapter 10, Section 5)
+
+##### Arc 2, Prologue and Chapter 1-12
+
+`102101` ("Chapter 0" Prologue, Section 1) - `103306` (Chapter 12, Section 6)
 
 #### Puella Historia
 
@@ -132,6 +132,26 @@ Note: the Story IDs of this chapter begin at `519601-0`, **inconsistent** with t
 
 Note: the Story IDs of this chapter begin at `104101-1`, **now consistent** with the Section/Quest Battle IDs.
 
+### Quest Battle ID
+
+
+
+### Story ID
+
+Internally the game identifies thousands of story JSON files with `storyId`.
+
+A `storyId` looks like `101301-1_1EqbA`, in which: 
+
+1. the leading `101301` part is the 6-digits [Section ID](#section-id).
+
+2. the following `-1` part is the splitted part index.
+
+3. the final `_1EqbA` part is the 5-character alphanumerical `secret` value.
+
+*Note: the `secret` value did not seem to exist in Main Story earlier than Arc 1 Chapter 3.*
+
+--------
+
 # Directory structure of `resource/`
 
 ## /scenario/
@@ -179,8 +199,6 @@ Mirrors story
 ##### /scenario/json/adv/scenario_5/
 
 Event story
-
-Each event has a four-digits event ID, eg. 
 
 ##### /scenario/json/adv/scenario_6/
 
