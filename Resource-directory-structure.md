@@ -32,6 +32,8 @@ Generally speaking the game contents are organized in a hierarchy like this:
 
 3. And then each `quest battle` has its corresponding part(s) of `story` played before/in the middle of/after the quest battle, thus the [Story ID](#story-id)s.
 
+4. There are also [Quest Adventure ID](#quest-adventure-id)s, which register (1) which stories have been read; (2) and whether the user chose to SKIP a story.
+
 You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
@@ -161,6 +163,12 @@ A `storyId` looks like `101301-1_1EqbA`, in which:
 3. the final `_1EqbA` part is the 5-character alphanumerical `secret` value.
 
 *Note: the `secret` value did not seem to exist in Main Story earlier than Arc 1 Chapter 3.*
+
+### Quest Adventure ID
+
+Referenced as `adventureId` internally.
+
+`adventureId` looks very similar to [Story ID](#story-id) but it **MAY OR MAY NOT** contain the ending `secret` part.
 
 --------
 
