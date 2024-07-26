@@ -222,7 +222,9 @@ Event story
 
 ##### /scenario/json/adv/scenario_6/
 
-Special story (and other miscellaneous ones)
+Special story (`campaignStoryList` in `magica/api/page/StoryCollection`)
+
+(and possibly other miscellaneous ones?)
 
 ##### /scenario/json/adv/scenario_7/
 
