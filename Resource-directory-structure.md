@@ -166,6 +166,8 @@ A `storyId` looks like `101301-1_1EqbA`, in which:
 
 *Note: the `secret` value did not seem to exist in Main Story earlier than Arc 1 Chapter 3.*
 
+*Another note: section `102005` seem to have multiple different `secret` values therefore its entry in `userSectionList` does not have a `secret` field.*
+
 ### Quest Adventure ID
 
 Referenced as `adventureId` internally.
