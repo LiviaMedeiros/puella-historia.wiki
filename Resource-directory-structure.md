@@ -28,7 +28,7 @@ Typically:
 
 Generally speaking the game contents are organized in a hierarchy like this:
 
-1. Firstly the story consists of multiple `chapters`, a `chapter` consists of `section(s)`, thus we have numerical 6-digits [Section ID](#section-id)s.
+1. Firstly the story consists of multiple `chapters`, a `chapter` consists of `section(s)`, thus we have numerical 6-7-digits [Section ID](#section-id)s.
 
 2. Then a `section` consists of one or multiple `quest battle(s)`, thus we have also purely numerical [Quest Battle ID](#quest-battle-id)s.
 
@@ -40,7 +40,7 @@ You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
 
-Purely numerical. 6-digits, eg. `101101`.
+Purely numerical. 6-7-digits, eg. `101101`. (rarely 7-digits)
 
 Note: referenced as `sectionId` internally.
 
@@ -176,7 +176,7 @@ Internally the game identifies thousands of story JSON files with `storyId`.
 
 A `storyId` looks like `101301-1_1EqbA`, in which: 
 
-1. the leading `101301` part **might be** the 6-digits [Section ID](#section-id) - but **there are exceptions!** eg. storyId `101801-6_a7FVS` corresponds to `sectionId` 101851.
+1. the leading `101301` part **might be** the 6-7-digits [Section ID](#section-id) - but **there are exceptions!** eg. storyId `101801-6_a7FVS` corresponds to `sectionId` 101851.
 
 2. the following `-1` part is the splitted part index.
 
