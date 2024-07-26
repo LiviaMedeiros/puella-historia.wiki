@@ -218,7 +218,7 @@ Mirrors story, Battle Museum story (`REG_ACC`), Extermination event story (`EXTE
 
 ##### /scenario/json/adv/scenario_5/
 
-Event story (but some are actually placed in [/scenario/json/adv/scenario_4/](#scenariojsonadvscenario_4))
+Event story (but Extermination stories are actually placed in [/scenario/json/adv/scenario_4/](#scenariojsonadvscenario_4))
 
 ##### /scenario/json/adv/scenario_6/
 
