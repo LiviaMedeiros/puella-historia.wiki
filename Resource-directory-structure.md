@@ -214,11 +214,11 @@ Mahou shoujo story
 
 ##### /scenario/json/adv/scenario_4/
 
-Mirrors story, Battle Museum story (`REG_ACC`), Extermination story (`EXTERMINATION`)
+Mirrors story, Battle Museum story (`REG_ACC`), Extermination event story (`EXTERMINATION`)
 
 ##### /scenario/json/adv/scenario_5/
 
-Event story (but some are moved to [/scenario/json/adv/scenario_4/](#scenariojsonadvscenario_4))
+Event story (but some are actually placed in [/scenario/json/adv/scenario_4/](#scenariojsonadvscenario_4))
 
 ##### /scenario/json/adv/scenario_6/
 
