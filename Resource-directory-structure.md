@@ -164,7 +164,7 @@ Internally the game identifies thousands of story JSON files with `storyId`.
 
 A `storyId` looks like `101301-1_1EqbA`, in which: 
 
-1. the leading `101301` part **might be** the 6-digits [Section ID](#section-id) - but **there are exceptions!** eg. storyId `101801-6` corresponds to `sectionId` 101851.
+1. the leading `101301` part **might be** the 6-digits [Section ID](#section-id) - but **there are exceptions!** eg. storyId `101801-6_a7FVS` corresponds to `sectionId` 101851.
 
 2. the following `-1` part is the splitted part index.
 
