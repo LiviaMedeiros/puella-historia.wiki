@@ -6,7 +6,7 @@ The `live2dId` simply consists of 4-digits [Unit ID](#unit-id) and 2-digits [Cos
 
 ### Unit ID
 
-Each magical girl **unit** has an 4-digits Unit ID, internally referenced as `charaId`.
+Each magical girl **unit** has an 4-digits Unit ID, internally referenced as `charaNo`.
 
 Note that, for example, [Tamaki Iroha](https://magireco.fandom.com/wiki/Tamaki_Iroha) and [Tamaki Iroha (Mizugi ver.)](https://magireco.fandom.com/wiki/Tamaki_Iroha_(Mizugi_ver.)) are distinct and different units, which have different unit IDs of `1001` and `1101`.
 
