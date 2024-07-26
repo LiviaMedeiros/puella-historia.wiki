@@ -250,6 +250,10 @@ Special story (`campaignStoryList` in `magica/api/page/StoryCollection`)
 
 Costume story
 
+##### /scenario/json/adv/scenario_9/
+
+Scene0 story
+
 #### /scenario/json/general/
 
 * [Live2D ID](#live2d-id).json
