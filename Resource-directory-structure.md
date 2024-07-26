@@ -138,6 +138,12 @@ Note: the Story IDs of this chapter begin at `519601-0`, **inconsistent** with t
 
 Note: the Story IDs of this chapter begin at `104101-1`, **now consistent** with the Section/Quest Battle IDs.
 
+#### Scene0
+
+Scene0 stories have `sectionId`s starting with `9`. All Scene0 stories have no corresponding quest, or `NONE`-type dummy quest internally.
+
+Scene0 battles does **NOT** have corresponding story, and their `sectionId`s start with `1042`.
+
 ### Quest Battle ID
 
 Also purely numerical. Just [Section ID](#section-id) concatenated with the battle index number.
