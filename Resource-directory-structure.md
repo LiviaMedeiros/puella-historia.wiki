@@ -138,6 +138,18 @@ Note: the Story IDs of this chapter begin at `519601-0`, **inconsistent** with t
 
 Note: the Story IDs of this chapter begin at `104101-1`, **now consistent** with the Section/Quest Battle IDs.
 
+#### Another Story
+
+##### Another Story Arc 1
+
+There's no Chapter 1 in Another Story Arc 1.
+
+`205201` (Chapter 2, Section 1) - `206002` (Chapter 10, Section 2)
+
+##### Another Story Arc 2
+
+`207101` (Chapter 1, Section 1) - `208104` (Chapter 11, Section 4)
+
 #### Scene0
 
 Scene0 stories have `sectionId`s starting with `9`. All Scene0 stories have no corresponding quest, or `NONE`-type dummy quest internally.
