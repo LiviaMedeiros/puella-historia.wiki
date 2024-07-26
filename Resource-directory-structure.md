@@ -40,7 +40,7 @@ You may also refer to [/scenario/json/adv/](#scenariojsonadv).
 
 ### Section ID
 
-Purely numerical. 6-7-digits, eg. `101101`. (rarely 7-digits)
+Purely numerical. 6-7-digits, eg. `101101`. (rarely 7-digits, eg. `5192100`, `storyId` `5192100-30_LFy22`)
 
 Note: referenced as `sectionId` internally.
 
