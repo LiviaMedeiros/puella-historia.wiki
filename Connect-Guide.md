@@ -75,7 +75,10 @@ For simplicity, space, and reduction in research time. Only a method for install
     - Instructions on how to do so: https://support.mozilla.org/en-US/kb/how-do-i-change-desktop-view-firefox-android
 4. Click "Add to Firefox"
     - Warning: after installing, you will be redirected to the developer's website, where there may be fake download button ads. Do not click on them.
-5. Return to https://connect.magica-us.com/. Connect is now set up.
+5. CORS needs to be first enabled, as the extension disables it by default, in order to do so: tap the hamburger menu in the browser > Extensions and enable CORS by tapping the extension's icon
+    - Disabled: ![35941](https://github.com/user-attachments/assets/a0e88d15-7bae-4810-90fb-eb9338967916)
+    - Enabled: ![359474](https://github.com/user-attachments/assets/abdac2dd-3806-431a-ad52-06df72d4d2b7)
+6. Return to https://connect.magica-us.com/. Connect is now set up.
     - Remember to go to the extension manager and uninstall the extension when you're done because having CORS unblocked is a major security weakness that a malicious website can take advantage of.
 
 ## Step 2: Downloading the account data
