@@ -91,7 +91,7 @@ Note: this method logs you out of you device.
     - Country code rules are described here https://magireco.fandom.com/wiki/Account_Transfer#Country_Code_Mismatches
     - TunnelBear has a known issue, but can still be used. Other VPNs may have problems too. Check the troubleshooting guide if you have problems.
 2. Enter your transfer ID and password.
-3. Hit the pink button.
+3. Punch the cute pink button.
 4. Collecting data may take 5 or more minutes, depending on your network and computer speed. Wait for it to finish.
 5. If a zip file is downloaded, you have successfully saved your data.
 6. Log back into your device. Make sure to follow country code rules.
@@ -105,7 +105,7 @@ C5XyOsaM.json Is a credential file for your account. The advantage of this metho
     - On the official app, it can be found at `/data/data/com.aniplex.magireco/files/madomagi/C5XyOsaM.json`
     - On Rayshift, it can be found at `/data/data/io.kamihama.magiatranslate/files/madomagi/C5XyOsaM.json`
 3. Upload C5XyOsaM.json to Connect
-4. Hit the pink button.
+4. Punch the cute pink button.
 5. If a zip file is downloaded, you have successfully saved your data.
 
 ### Trouble shooting
