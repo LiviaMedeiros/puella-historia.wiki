@@ -130,4 +130,8 @@ Some data are only be present under specific circumstances and will be skipped o
 
 ## What's next?
 
-Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you. As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
+Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you.
+
+The zip file is a snapshot of your account, so if you advance your account (e.g. get a new magical girl), you'll need to create a new backup to save it.
+
+As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
