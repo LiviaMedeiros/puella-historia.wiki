@@ -20,7 +20,7 @@ The first step is to prepare Connect. This involves either loading the CORSless 
 ### PC
 
 #### Method 1: CORSless with console
-1. Go to https://android.magi-reco.com/
+1. Go to https://android.magi-reco.com/magica/index.html
 2. Open the console.
     - Chrome: Press ctrl + shift + j on Windows/Linux or cmd + option + j on MacOS
     - Firefox: Press ctrl + shift + k on Windows/Linux of cmd + option + k on MacOS
@@ -29,12 +29,12 @@ The first step is to prepare Connect. This involves either loading the CORSless 
     - You should see the following (example in Firefox):
 
     ![Import command in console](https://github.com/user-attachments/assets/8ad9e49f-d0de-4014-b489-c3202fd7bba7)
-4. If it was successful, the address bar should say you are still on https://android.magi-reco.com/ but now you see the Connect UI
+4. If it was successful, the address bar should say you are still on https://android.magi-reco.com/magica/index.html but now you see the Connect UI
 
 ![Connect main screen](https://github.com/user-attachments/assets/81554aaa-eb99-4eae-9c9c-51d4bef8fd4b)
 
 #### Method 2: CORSless with address bar
-1. Go to https://android.magi-reco.com/
+1. Go to https://android.magi-reco.com/magica/index.html
 2. Copy `javascript:import('https://connect.magica-us.com/law-of-cycles');` into the address bar
     - Check if the `javascript:` at the beginning was removed. Most browsers strip it when you try to copy and paste in JavaScript code as a security measure.
     - Make sure to replace the existing URL so it's just the JavaScript string.
@@ -59,7 +59,7 @@ The first step is to prepare Connect. This involves either loading the CORSless 
 This method has only been reported to work with Chrome on Android, although you are free to try other browsers and devices.
 
 1. Open Chrome on Android
-2. Go to https://android.magi-reco.com/
+2. Go to https://android.magi-reco.com/magica/index.html
 3. Copy `javascript:import('https://connect.magica-us.com/law-of-cycles');` into the address bar
     - Check if the `javascript:` at the beginning was removed. Most browsers strip it when you try to copy and paste in JavaScript code as a security measure.
     - Make sure to replace the existing URL so it's just the JavaScript string.
