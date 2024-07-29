@@ -95,6 +95,7 @@ Note: this method logs you out of you device.
 4. Collecting data may take 5 or more minutes, depending on your network and computer speed. Wait for it to finish.
 5. If a zip file is downloaded, you have successfully saved your data.
 6. Log back into your device. Make sure to follow country code rules.
+    - It is important to do this before EoS so you have access to the archive app and Exedra transfer code.
     - This won't apply to most of you, but if you are helping the Magia Union Translation collect data with the proxy/archive app, you need to follow the archive app tutorial to log back in, just like when you logged in the first time. Make sure to upgrade to rayshift_debug before opening the app.
 
 #### Method 2: Use `C5XyOsaM.json`
@@ -136,5 +137,7 @@ Some data are only be present under specific circumstances and will be skipped o
 Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you.
 
 The zip file is a snapshot of your account, so if you advance your account (e.g. get a new magical girl), you'll need to create a new backup to save it.
+
+If you used the transfer ID and password, remember to transfer back into the app before EoS so you will have the archive app and Exedra transfer code.
 
 As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
