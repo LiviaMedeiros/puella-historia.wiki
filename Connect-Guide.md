@@ -97,14 +97,14 @@ Note: this method logs you out of you device.
 6. Log back into your device. Make sure to follow country code rules.
     - This won't apply to most of you, but if you are helping the Magia Union Translation collect data with the proxy/archive app, you need to follow the archive app tutorial to log back in, just like when you logged in the first time. Make sure to upgrade to rayshift_debug before opening the app.
 
-#### Method 2: Use C5XyOsaM.json
-C5XyOsaM.json Is a credential file for your account. The advantage of this method is that you don't have to worry about country code issues and you won't get logged out of your account. However, root is required.
+#### Method 2: Use `C5XyOsaM.json`
+`C5XyOsaM.json` Is a credential file for your account. The advantage of this method is that you don't have to worry about country code issues and you won't get logged out of your account. However, root is required.
 
 1. Root you Android device.
-2. Get your C5XyOsaM.json
+2. Get your `C5XyOsaM.json`
     - On the official app, it can be found at `/data/data/com.aniplex.magireco/files/madomagi/C5XyOsaM.json`
     - On Rayshift, it can be found at `/data/data/io.kamihama.magiatranslate/files/madomagi/C5XyOsaM.json`
-3. Upload C5XyOsaM.json to Connect
+3. Upload `C5XyOsaM.json` to Connect
 4. Punch the cute pink button.
 5. If a zip file is downloaded, you have successfully saved your data.
 
