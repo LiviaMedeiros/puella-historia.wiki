@@ -109,7 +109,7 @@ Note: this method logs you out of you device.
 4. Punch the cute pink button.
 5. If a zip file is downloaded, you have successfully saved your data.
 
-### Trouble shooting
+### Troubleshooting
 
 #### Error 1: You get an error telling you that there was an error while parsing a JSON or that it unexpectedly received HTML while using a VPN.
 Example of SyntaxError:
