@@ -134,10 +134,8 @@ Some data are only be present under specific circumstances and will be skipped o
 
 ## What's next?
 
-Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you.
-
-The zip file is a snapshot of your account, so if you advance your account (e.g. get a new magical girl), you'll need to create a new backup to save it.
-
-If you used the transfer ID and password, remember to transfer back into the app before EoS so you will have the archive app and Exedra transfer code.
-
-As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
+- Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you.
+- The zip file is a snapshot of your account, so if you advance your account (e.g. get a new magical girl), you'll need to create a new backup to save it.
+- If you used the transfer ID and password, remember to transfer back into the app before EoS so you will have the archive app and Exedra transfer code.
+    - Some people found that after transferring back, the app starts verifying data integrity and it can take a long time to finish. The progress will say "-/-" and the bar won't move. If you see that, just wait for it to complete. It's not a cause for concern unless it takes a super long time.
+- As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
