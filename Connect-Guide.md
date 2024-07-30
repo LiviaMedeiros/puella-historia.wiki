@@ -8,7 +8,7 @@ There are two uses:
 
 We recommend using Connect sooner rather than later, because some people run into issues using it or transferring your account back after (e.g. country code issues), and you will no longer be able to download your data after End of Service. You can always create a second, more up to date, backup later
 
-# Basic instructions.
+# Basic instructions
 Press the pink question mark at the top for basic instructions.
 
 ![connect help](https://github.com/user-attachments/assets/56ba1e50-b49b-478b-8e97-1e64153e1958)
