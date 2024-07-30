@@ -122,6 +122,8 @@ Example of SyntaxError:
 
 A known issue with TunnelBear is that sometimes the game server will respond with an HTML page telling it to upgrade to a new version instead of JSON. Other VPNs may also experience this, but we have no evidence yet. Fortunately, only some servers are reconnected. To fix this simply disconnect and reconnect, or switch to a different country and back, to switch servers. Switching servers within the same country works. You can check your IP address with a website to verify that you're on a different server. Every time you switch servers, try Connect again. Keep doing this until it works.
 
+Alternatively, you can try a different VPN app, such as the free version of ProtonVPN.
+
 #### Error 2: You get a NetworkError but the zip file is still downloaded
 
 Example of NetworkError:
