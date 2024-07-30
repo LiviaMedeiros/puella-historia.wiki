@@ -2,7 +2,9 @@
 [Connect](https://connect.magica-us.com/) is a tool for backing up your Magia Record account data.
 
 # Why use Connect
-In the event a private server is created, we plan to allow people to use their saved data to upload their account.
+There are two uses:
+- In the event a private server is created, we plan to allow people to use their saved data to upload their account.
+- We also plan to make a web viewer. It will let you view the details of your account with the zip file.
 
 We recommend using Connect sooner rather than later, because some people run into issues, and you will no longer be able to download your data after End of Service. You can always create a second, more up to date, backup later
 
@@ -99,7 +101,9 @@ Note: this method logs you out of you device.
     - This won't apply to most of you, but if you are helping the Magia Union Translation collect data with the proxy/archive app, you need to follow the archive app tutorial to log back in, just like when you logged in the first time. Make sure to upgrade to rayshift_debug before opening the app.
 
 #### Method 2: Use `C5XyOsaM.json`
-`C5XyOsaM.json` Is a credential file for your account. The advantage of this method is that you don't have to worry about country code issues and you won't get logged out of your account. However, root is required.
+`C5XyOsaM.json` Is a credential file for your account. You won't need to use your transfer ID and password.
+
+The advantage of this method is that you don't have to worry about country code issues and you won't get logged out of your account. However, root is required.
 
 1. Root you Android device.
 2. Get your `C5XyOsaM.json`
@@ -132,10 +136,14 @@ It is not known why this happens, but you should be able to download your accoun
 
 Some data are only be present under specific circumstances and will be skipped otherwise. This is normal and not a problem.
 
+#### Other issues
+If you have other issues, you can visit the Magia Union Translation discord for help. If you share screenshots, make sure to not include your transfer credentials in them.
+
 ## What's next?
 
 - Once you have your zip file, congratulations! your data is now safe. Take care not to lose your file as we are not storing it for you.
 - The zip file is a snapshot of your account, so if you advance your account (e.g. get a new magical girl), you'll need to create a new backup to save it.
 - If you used the transfer ID and password, remember to transfer back into the app before EoS so you will have the archive app and Exedra transfer code.
     - Some people found that after transferring back, the app starts verifying data integrity and it can take a long time to finish. The progress will say "-/-" and the bar won't move. If you see that, just wait for it to complete. It's not a cause for concern unless it takes a super long time.
-- As another reminder, if you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
+- If you installed a CORS unblocker, make sure to uninstall it to avoid leaving a security weakness in your browser.
+- If you want to backup multiple accounts (not due to NetworkErrors in random places) or backup the same account multiple times, it's highly recommended to reload the page between backups.
