@@ -17,6 +17,8 @@ Press the pink question mark at the top for basic instructions.
 
 If you use Connect with your Transfer ID and password, it will log you out of your app. You want to log back in after so you can get the official archive app and Exedra transfer code. If you don't have access to your Magia Record device, you might want to hold off on using Connect, or be willing to transfer you account into an emulator after.
 
+A few people reported being unable to transfer their account back because of country code errors, although one of them was able to transfer into Rayshift. It is unclear why this is happening, but the vast majority of people were able to transfer back. If you want to avoid the risk completely, use the `C5XyOsaM.json` method instead of transfer ID and password because it does not log you out.
+
 # How to use Connect
 Connect can be used on both mobile and PC. Due to the wide variety of different platforms and browsers, not all the methods may work for you. Please try all that you can until you find something that works.
 
@@ -124,7 +126,7 @@ Example of SyntaxError:
 
 ![Connect SyntaxError](https://github.com/user-attachments/assets/ef4ccec7-578f-4691-859e-0b323d3ad0ff)
 
-A known issue with TunnelBear is that sometimes the game server will respond with an HTML page telling it to upgrade to a new version instead of JSON. Other VPNs may also experience this, but we have no evidence yet. Fortunately, only some servers are reconnected. To fix this simply disconnect and reconnect, or switch to a different country and back, to switch servers. Switching servers within the same country works. You can check your IP address with a website to verify that you're on a different server. Every time you switch servers, try Connect again. Keep doing this until it works.
+A known issue with TunnelBear is that sometimes the game server will respond with an HTML page telling it to upgrade to a new version instead of JSON. Other VPNs may also experience this, but we have no evidence yet. Fortunately, only some servers are reconnected. To fix this simply disconnect and reconnect, or switch to a different country and back, to switch servers (disconnecting and immediately reconnecting does not switch servers). You can check your IP address with a website to verify that you're on a different server. Every time you switch servers, try Connect again. Keep doing this until it works.
 
 Alternatively, you can try a different VPN app, such as the free version of ProtonVPN.
 
@@ -142,8 +144,15 @@ It is not known why this happens, but you should be able to download your accoun
 
 Some data are only be present under specific circumstances and will be skipped otherwise. This is normal and not a problem.
 
+#### Country code issues while transferring back
+
+* If you have country code issues, first read carefully [this guide](https://magireco.fandom.com/wiki/Account_Transfer#Country_Code_Mismatches) and follow it's instructions. Notably, you need to reset the country code after getting a country code error.
+* Try using a different proxy or VPN (e.g. ProtonVPN).
+* Try using the same device you used Connect on. If you were able to use Connect with the transfer ID and password, you must have gotten past the country code requirement.
+* Try using [Rayshift](https://www.tumblr.com/muffinrecord/652534933645115392/the-rayshift-patch-guide). One person reported being able to transfer into Rayshift without a VPN, despite having country code issues with the official app.
+
 #### Other issues
-If you have other issues, you can visit the Magia Union Translation discord for help. If you share screenshots, make sure to not include your transfer credentials in them.
+If you have other issues, you can visit the [Magia Union Translation Discord](https://discord.gg/magia-union-translations) for help. If you share screenshots, make sure to not include your transfer credentials in them.
 
 ## What's next?
 
