@@ -17,7 +17,7 @@ Press the pink question mark at the top for basic instructions.
 
 If you use Connect with your Transfer ID and password, it will log you out of your app. You want to log back in after so you can get the official archive app and Exedra transfer code. If you don't have access to your Magia Record device, you might want to hold off on using Connect, or be willing to transfer you account into an emulator after.
 
-A few people reported being unable to transfer their account back because of country code errors, although one of them was able to transfer into Rayshift. It is unclear why this is happening, but the vast majority of people were able to transfer back. If you want to avoid the risk completely, use the `C5XyOsaM.json` method instead of transfer ID and password because it does not log you out.
+A few people reported being unable to transfer their account back because of country code errors, although one of them was able to transfer into Rayshift. It is unclear why this is happening or if it's related to Connect, but the vast majority of people were able to transfer back. If you want to avoid the risk completely, use the `C5XyOsaM.json` method instead of transfer ID and password because it does not log you out.
 
 # How to use Connect
 Connect can be used on both mobile and PC. Due to the wide variety of different platforms and browsers, not all the methods may work for you. Please try all that you can until you find something that works.
