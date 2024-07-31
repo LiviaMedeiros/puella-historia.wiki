@@ -73,7 +73,7 @@ This method has only been reported to work with Chrome on Android, although you 
 5. If successful, you should see the Connect UI. A screenshot of it is in method 1.
 
 #### Method 5: CORS unblocker
-For simplicity, space, and reduction in research time. Only a method for install a CORS unblocker for Firefox on Android will be described. You may conduct your own research for browsers and devices.
+For simplicity, space, and reduction in research time. Only a method for install a CORS unblocker for Firefox on Android will be described. You may conduct your own research for other browsers and devices.
 
 1. Open Firefox on Android.
 2. Go to https://addons.mozilla.org/en-US/firefox/addon/cors-unblock/
