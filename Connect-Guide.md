@@ -4,6 +4,7 @@
 # Why use Connect
 There are two uses:
 - In the event a private server is created, we plan to allow people to use their saved data to upload their account.
+    - A snapshot is not required to use the private server. This is for if you want to continue with the same account.
 - We also plan to make a web viewer. It will let you view the details of your account with the zip file.
 
 We recommend using Connect sooner rather than later, because some people run into issues using it or transferring your account back after (e.g. country code issues), and you will no longer be able to download your data after End of Service. You can always create a second, more up to date, backup later
