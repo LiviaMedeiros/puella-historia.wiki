@@ -1,6 +1,8 @@
 # What is Connect
 [Connect](https://connect.magica-us.com/) is a tool for backing up your Magia Record account data.
 
+**Post EoS Update: Because it is unknown whether Connect can still work post EoS, it is now closed to avoid the risk of people getting banned trying to use it.**
+
 # Why use Connect
 There are two uses:
 - In the event a private server is created, we plan to allow people to use their saved data to upload their account.
